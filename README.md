@@ -8,11 +8,13 @@ I previously shipped a Flutter web and mobile app at AD2Click Media and built in
 
 ## Selected work
 
-| Project | What it shows |
+| Project | What I worked on |
 | --- | --- |
-| [Subscription Billing System](https://github.com/Alok345/subscription-billing-system) | A NestJS and MySQL API for recording usage, tracking quotas, and calculating overage charges. |
-| [User Management in CodeIgniter](https://github.com/Alok345/user_management_codeIgnitor) | A PHP and MySQL example with server-rendered user management screens and form validation. |
-| [Software Engineering Portfolio](https://github.com/Alok345/First-portfolio) | A responsive React portfolio with project write-ups and links to working samples. [View the site](https://alok-sde.vercel.app/) |
+| HRMS and Attendance | A Flutter and Firebase employee app for attendance, leave, expenses, and payroll, with admin approval and export screens. |
+| WhatsApp Automation Dashboard | Updated the branding and clarified operator sign-in for an existing integration gateway dashboard with session and webhook controls. |
+| Studio Dashboard Starter | A Next.js foundation with Firebase sign-in and protected navigation. The project and enquiry areas are scaffolded. |
+
+[Read the case studies](https://alok-sde.vercel.app/#projects)
 
 ## Freelance work
 
