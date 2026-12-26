@@ -1,24 +1,35 @@
 # Alok Kumar Panday
 
-**Software Development Engineer II at TestGrid · Backend and Full-Stack Engineering**
+Software Development Engineer II at TestGrid. I work on backend and full-stack applications, with a focus on PHP, JavaScript, APIs, and database-backed systems.
 
-I build and maintain backend features for test automation products using PHP, CodeIgniter, MySQL, JavaScript, and REST APIs. At TestGrid, my work includes audit history, project-level access controls, and validation for codeless and scriptless testing workflows.
+[Portfolio](https://alok-sde.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/alok31/)
 
-I previously shipped a Flutter web and mobile app at AD2Click Media and built internal HRMS and EV dashboards at Electromotion using Next.js and Firebase.
+## What I've worked on
 
-## Selected work
+At TestGrid, I've worked on audit logs, project-level access controls, and a scriptless test editor. I also reduced a JavaScript bundle's transfer size from 4.1 MB to 350 KB with gzip and removed PHP session locking that was holding up concurrent requests.
 
-| Project | What I worked on |
-| --- | --- |
-| HRMS and Attendance | A Flutter and Firebase employee app for attendance, leave, expenses, and payroll, with admin approval and export screens. |
-| WhatsApp Automation Dashboard | Updated the branding and clarified operator sign-in for an existing integration gateway dashboard with session and webhook controls. |
-| [Claude Code Playground fork](https://github.com/Alok345/claude-code-playground) | Fixed two reported issues in Replay Theater and Blast Radius; added unit tests. The fixes are available in the fork. |
-| Studio Dashboard Starter | A Next.js foundation with Firebase sign-in and protected navigation. The project and enquiry areas are scaffolded. |
+Earlier, I built web and mobile applications using Next.js, Node.js, Flutter, Firebase, and MySQL. My work has included HR management, order workflows, API integrations, and mobile releases.
 
-[Read the case studies](https://alok-sde.vercel.app/#projects)
+## Selected projects
 
-## Freelance work
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Subscription Billing System](https://github.com/Alok345/subscription-billing-system) | Records metered usage and calculates monthly quota and overage. | NestJS, TypeScript, MySQL |
+| [User Management](https://github.com/Alok345/user_management_codeIgnitor) | Adds, edits, and lists users with server-side validation. | PHP, CodeIgniter, MySQL |
+| [Month Task Planner](https://github.com/Alok345/month-task-planner) | Organizes tasks in a monthly calendar with drag-and-drop interactions. | React, TypeScript |
+| [Studio Dashboard](https://github.com/Alok345/studio) | Dashboard with sign-in, project, and enquiry pages. | Next.js, Firebase |
+| [Portfolio](https://github.com/Alok345/First-portfolio) | Selected work, career timeline, and contact links. | React, Vite, Tailwind CSS |
 
-I can help with scoped PHP and MySQL fixes, REST API integrations, and internal dashboards. If you have a project in mind, share what needs to change and your target timeline.
+## Open source
 
-[Portfolio](https://alok-sde.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/alok31/)
+- Contributed fixes and regression tests to [ODOCUST Academic Portal Monitor](https://github.com/haseeb786-code/portal-app/pulls?q=is%3Apr+author%3AAlok345+is%3Amerged), including grade calculations, activity updates, and ZIP document parsing.
+- Opened a [WebStatus pull request](https://github.com/GoogleChrome/webstatus.dev/pull/3110) linking feature pages to their source definitions. It is awaiting review.
+
+## Skills
+
+- **Languages:** JavaScript, PHP, Java, Python, Dart, C, SQL, HTML, CSS
+- **Frameworks:** React, Next.js, Node.js, Express, CodeIgniter, Flutter, Redux, jQuery, Socket.IO
+- **Data and cloud:** MySQL, PostgreSQL, MongoDB, Firebase, Supabase, Google Cloud
+- **Tools and practices:** Git, Linux, Nginx, Apache, Postman, Selenium, Appium, REST APIs, RBAC
+
+I'm interested in backend engineering, practical automation, and full-stack projects. Feel free to [connect on LinkedIn](https://www.linkedin.com/in/alok31/) if you'd like to talk about engineering or work together.
