@@ -12,6 +12,7 @@ I previously shipped a Flutter web and mobile app at AD2Click Media and built in
 | --- | --- |
 | HRMS and Attendance | A Flutter and Firebase employee app for attendance, leave, expenses, and payroll, with admin approval and export screens. |
 | WhatsApp Automation Dashboard | Updated the branding and clarified operator sign-in for an existing integration gateway dashboard with session and webhook controls. |
+| [Claude Code Playground fork](https://github.com/Alok345/claude-code-playground) | Fixed two reported issues in Replay Theater and Blast Radius; added unit tests. The fixes are available in the fork. |
 | Studio Dashboard Starter | A Next.js foundation with Firebase sign-in and protected navigation. The project and enquiry areas are scaffolded. |
 
 [Read the case studies](https://alok-sde.vercel.app/#projects)
