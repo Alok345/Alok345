@@ -18,7 +18,7 @@ Earlier, I built web and mobile applications using Next.js, Node.js, Flutter, Fi
 | [User Management](https://github.com/Alok345/user_management_codeIgnitor) | Adds, edits, and lists users with server-side validation. | PHP, CodeIgniter, MySQL |
 | [Month Task Planner](https://github.com/Alok345/month-task-planner) | Organizes tasks in a monthly calendar with drag-and-drop interactions. | React, TypeScript |
 | [Studio Dashboard](https://github.com/Alok345/studio) | Dashboard with sign-in, project, and enquiry pages. | Next.js, Firebase |
-| [Portfolio](https://github.com/Alok345/First-portfolio) | Selected work, career timeline, and contact links. | React, Vite, Tailwind CSS |
+| [Portfolio](https://github.com/Alok345/bio) | Selected work, career timeline, and contact links. | Next.js, TypeScript, Firebase |
 
 ## Open source
 
